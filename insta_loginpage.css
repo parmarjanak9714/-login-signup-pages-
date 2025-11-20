@@ -1,0 +1,91 @@
+body{
+    font-family: Arial,sans-serif;
+    margin: 0;
+    height: 100vh;
+    background: url('./Media/login\ insta.jpeg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.overlay{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+.contaner{
+    position: relative;
+    z-index: 1;
+    width: 350px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+    box-shadow:0 0 25px rgba(0,0,0,0.3);
+    text-align: center;
+    animation: fadeln 0.8s ease-in-out;
+
+}
+.logo{
+    font-family:'Brush Script MT',cursive;
+    font-size: 42px;
+    color: white;
+    margin-bottom: 20px;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 5px;
+    background: rgba(255,255,255,0.8);
+    outline: none;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background: #0095f6;
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover{
+    background: #007ac1;
+}
+.driver{
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    color: white;
+}
+.driver::before,.driver::after{
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid rgba(255,255,255,0.5);
+}
+.driver:not(:empty)::before{
+    margin-right: 10px;
+}
+.driver.driver:not(:empty)::after{
+    margin-left: 10px;
+}
+a{
+    color: #cce7ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+.singup{
+    margin-top: 10px;
+    font-size: 14px;
+    color: white;
+}
+.singup a{
+    color: #fff;
+    font-weight: bold;
+}
+@keyframes fadeln{
+    from{opacity: 0; transform: translateY(0);}
+    
+}
